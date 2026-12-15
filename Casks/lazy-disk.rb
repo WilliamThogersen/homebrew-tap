@@ -1,6 +1,6 @@
 cask "lazy-disk" do
-  version "0.1.0"
-  sha256 "62bb666fcabb65bc76e3c251c41fb65de14d411943e4c1bc2b25bb7743c1d2db"
+  version "0.1.1"
+  sha256 "80e6481729e306c35e0757cef07f5588618fd436a4751b72e5c06136dad3b3df"
 
   url "https://github.com/WilliamThogersen/lazy-disk/releases/download/v#{version}/LazyDisk-#{version}-arm64.tar.gz"
   name "Lazy Disk"
