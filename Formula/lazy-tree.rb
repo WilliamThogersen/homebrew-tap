@@ -1,12 +1,17 @@
 class LazyTree < Formula
   desc "Many cheap git worktrees of one project, each with its own database"
   homepage "https://github.com/WilliamThogersen/lazy-tree"
-  version "0.1.2"
   license "MIT"
 
   on_macos do
-    url "https://github.com/WilliamThogersen/lazy-tree/releases/download/v0.1.2/lazy-tree-macos.tar.gz"
-    sha256 "9b484edfb09261beecc7da0d71c00248e5101d53f0885744c1102fe24d924471"
+    on_intel do
+      url "https://github.com/WilliamThogersen/lazy-tree/releases/download/v0.1.2/lazy-tree-macos.tar.gz"
+      sha256 "9b484edfb09261beecc7da0d71c00248e5101d53f0885744c1102fe24d924471"
+    end
+    on_arm do
+      url "https://github.com/WilliamThogersen/lazy-tree/releases/download/v0.1.2/lazy-tree-macos.tar.gz"
+      sha256 "9b484edfb09261beecc7da0d71c00248e5101d53f0885744c1102fe24d924471"
+    end
   end
 
   on_linux do
