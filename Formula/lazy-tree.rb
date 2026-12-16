@@ -5,23 +5,23 @@ class LazyTree < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/WilliamThogersen/lazy-tree/releases/download/v0.1.4/lazy-tree-macos.tar.gz"
-      sha256 "7e985ef50bfdb3b66fd2bd507aad8d818a0ed4201bd6fcd402af54f02f51ff77"
+      url "https://github.com/WilliamThogersen/lazy-tree/releases/download/v0.1.5/lazy-tree-macos.tar.gz"
+      sha256 "cbfc136f82db7179e2257538842587682034fe2d0e19690a741665ceb327d1d4"
     end
     on_arm do
-      url "https://github.com/WilliamThogersen/lazy-tree/releases/download/v0.1.4/lazy-tree-macos.tar.gz"
-      sha256 "7e985ef50bfdb3b66fd2bd507aad8d818a0ed4201bd6fcd402af54f02f51ff77"
+      url "https://github.com/WilliamThogersen/lazy-tree/releases/download/v0.1.5/lazy-tree-macos.tar.gz"
+      sha256 "cbfc136f82db7179e2257538842587682034fe2d0e19690a741665ceb327d1d4"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/WilliamThogersen/lazy-tree/releases/download/v0.1.4/lazy-tree-linux-x86_64.tar.gz"
-      sha256 "df1e738820b84196f19dd61caeea09f2ecf1dae8ad0af9b0aa65753514a8bbcf"
+      url "https://github.com/WilliamThogersen/lazy-tree/releases/download/v0.1.5/lazy-tree-linux-x86_64.tar.gz"
+      sha256 "9e24ab4c3d4ec0ceb5f7c7b9626c15ac5df5845df398c3140e74e28bd987580a"
     end
     on_arm do
-      url "https://github.com/WilliamThogersen/lazy-tree/releases/download/v0.1.4/lazy-tree-linux-aarch64.tar.gz"
-      sha256 "538582e50e7df804a08c5ff526d9a15d3cd6133c4bbcd52802cd5a0793f6e3a1"
+      url "https://github.com/WilliamThogersen/lazy-tree/releases/download/v0.1.5/lazy-tree-linux-aarch64.tar.gz"
+      sha256 "b3f871ab5033d2f7b59b8b0b0fb3bafb582be4a3f570e658cf6d608661a97f98"
     end
   end
 
